@@ -1,0 +1,27 @@
+# === Playwright ===
+node_modules/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+playwright/.auth/
+
+# === Otros entornos de pruebas ===
+**/results/
+**/reports/
+**/artifacts/
+
+# === Archivos temporales ===
+*.log
+*.tmp
+*.zip
+
+# === OS / IDE ===
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# === Dependencias de entorno ===
+package-lock.json
+.env
